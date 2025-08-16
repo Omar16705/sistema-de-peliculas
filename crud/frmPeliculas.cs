@@ -48,6 +48,7 @@ namespace crud
             if(p.EliminarPeliculas(id)==true)
             {
                 MessageBox.Show("Registro eliminado satisfactoriamente","Exito");
+                p.EliminarPeliculas(id);
                 MostrarPeliculas();
 
             }
@@ -76,6 +77,19 @@ namespace crud
             txtNombre.Text = dgvPeliculas.CurrentRow.Cells[1].Value.ToString();
             txtDirector.Text = dgvPeliculas.CurrentRow.Cells[2].Value.ToString();
             dtpFecha.Value = DateTime.Parse (dgvPeliculas.CurrentRow.Cells[3].Value.ToString());
+        }
+
+        private void btnBuscar_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                dgvPeliculas.DataSource = null;
+                dgvPeliculas.DataSource = Peliculas.Buscar(txtBuscar.Text);
+            }
+            catch (Exception ex) 
+            {
+                MessageBox.Show(ex.Message);
+            }
         }
     }
 }

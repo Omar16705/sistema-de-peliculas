@@ -11,7 +11,7 @@ namespace Modelos
 {
     internal class Conexion
     {
-        private static string servidor = "DESKTOP-JVGVM0A\\SQLEXPRESS";
+        private static string servidor = "DESKTOP-R09HVAC\\SQLEXPRESS";
         private static string baseDeDatos = "CRUD20250553";
 
         public static SqlConnection Conectar()

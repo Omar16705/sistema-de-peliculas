@@ -18,3 +18,27 @@ INSERT INTO peliculas (nombre,director,fechaLanzamiento) VALUES('The Shawshank R
 ('Fight Club','Frank David Fincher','1999-10-15')
 
 select *from peliculas
+
+create table Generos (
+idGenero int identity (1,1) primary key,
+nombreGenero varchar (30),
+idPelicula int,
+foreign key (idPelicula) references Peliculas (id_pelicula)
+
+);
+
+
+insert into Generos values ('Ficcion Detectivesca',1),('Drama',2),
+('Comedia Negra',3),('Crimen',5)
+
+select * from Generos
+
+select peliculas.id_pelicula, peliculas.nombre from Peliculas
+inner join Generos
+on Generos.idPelicula = peliculas.id_pelicula
+where peliculas.nombre like  '%a%'
+
+
+
+
+ 

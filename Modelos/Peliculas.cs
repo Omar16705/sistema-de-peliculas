@@ -93,5 +93,19 @@ namespace Modelos
 
 
         }
+
+        public static DataTable Buscar(string termino)
+        {
+            SqlConnection conexion = Conexion.Conectar();
+            string comando = $"select peliculas.id_pelicula, peliculas.nombre from Peliculas\r\n" +
+                $"inner join Generos\r\non Generos.idPelicula = peliculas.id_pelicula\r\n" +
+                $"where peliculas.nombre like  '%{termino}%'";
+            SqlDataAdapter ad = new SqlDataAdapter(comando,conexion);
+            DataTable dt = new DataTable();
+            ad.Fill(dt);
+            return dt;
+        }
+
+
     }
 }

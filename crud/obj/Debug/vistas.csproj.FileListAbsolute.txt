@@ -24,3 +24,17 @@ C:\Users\Estudiante\Desktop\CRUD-con-SQL\crud\obj\Debug\vistas.csproj.CoreCompil
 C:\Users\Estudiante\Desktop\CRUD-con-SQL\crud\obj\Debug\vistas.csproj.Up2Date
 C:\Users\Estudiante\Desktop\CRUD-con-SQL\crud\obj\Debug\crud.exe
 C:\Users\Estudiante\Desktop\CRUD-con-SQL\crud\obj\Debug\crud.pdb
+C:\Users\omara\Desktop\sistema-de-peliculas\crud\bin\Debug\crud.exe.config
+C:\Users\omara\Desktop\sistema-de-peliculas\crud\bin\Debug\crud.exe
+C:\Users\omara\Desktop\sistema-de-peliculas\crud\bin\Debug\crud.pdb
+C:\Users\omara\Desktop\sistema-de-peliculas\crud\bin\Debug\Modelos.dll
+C:\Users\omara\Desktop\sistema-de-peliculas\crud\bin\Debug\Modelos.pdb
+C:\Users\omara\Desktop\sistema-de-peliculas\crud\obj\Debug\vistas.csproj.AssemblyReference.cache
+C:\Users\omara\Desktop\sistema-de-peliculas\crud\obj\Debug\crud.exe.config
+C:\Users\omara\Desktop\sistema-de-peliculas\crud\obj\Debug\crud.frmPeliculas.resources
+C:\Users\omara\Desktop\sistema-de-peliculas\crud\obj\Debug\crud.Properties.Resources.resources
+C:\Users\omara\Desktop\sistema-de-peliculas\crud\obj\Debug\vistas.csproj.GenerateResource.cache
+C:\Users\omara\Desktop\sistema-de-peliculas\crud\obj\Debug\vistas.csproj.CoreCompileInputs.cache
+C:\Users\omara\Desktop\sistema-de-peliculas\crud\obj\Debug\vistas.csproj.Up2Date
+C:\Users\omara\Desktop\sistema-de-peliculas\crud\obj\Debug\crud.exe
+C:\Users\omara\Desktop\sistema-de-peliculas\crud\obj\Debug\crud.pdb
