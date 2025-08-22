@@ -55,7 +55,7 @@ namespace Modelos
         {
             string hashEnBaseDatos = "";
             SqlConnection conexion = Conexion.Conectar();
-            conexion.Open();
+           
             string query = "Select clave from Usuarios where Email = @Email";
             SqlCommand insertar = new SqlCommand(query,conexion);
             insertar.Parameters.AddWithValue("@Email",correo);
@@ -77,7 +77,7 @@ namespace Modelos
         public static DataTable cargharRoles()
         {
             SqlConnection connection = Conexion.Conectar();
-            connection.Open();
+            
             string query = "select idroles, nombre from roles";
             SqlDataAdapter dt = new SqlDataAdapter(query, connection);
             DataTable tabla = new DataTable();

@@ -1,23 +1,40 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\omara\\Desktop\\sistema-de-peliculas\\crud\\",
+  "WorkspaceRootPath": "C:\\Users\\Estudiante\\Desktop\\sistema-de-peliculas\\crud\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E7109953-BD70-4251-B60A-66EC508AE3D7}|vistas.csproj|c:\\users\\omara\\desktop\\sistema-de-peliculas\\crud\\frmpeliculas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E7109953-BD70-4251-B60A-66EC508AE3D7}|vistas.csproj|solutionrelative:frmpeliculas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{009AC883-1E1E-4B64-A9CB-FFDBB61E45C0}|..\\Modelos\\Modelos.csproj|c:\\users\\estudiante\\desktop\\sistema-de-peliculas\\modelos\\entidades\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E7109953-BD70-4251-B60A-66EC508AE3D7}|vistas.csproj|C:\\Users\\omara\\Desktop\\sistema-de-peliculas\\crud\\frmpeliculas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{E7109953-BD70-4251-B60A-66EC508AE3D7}|vistas.csproj|solutionrelative:frmpeliculas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{E7109953-BD70-4251-B60A-66EC508AE3D7}|vistas.csproj|c:\\users\\estudiante\\desktop\\sistema-de-peliculas\\crud\\user\\frmregistraruser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7109953-BD70-4251-B60A-66EC508AE3D7}|vistas.csproj|solutionrelative:user\\frmregistraruser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{009AC883-1E1E-4B64-A9CB-FFDBB61E45C0}|..\\Modelos\\Modelos.csproj|c:\\users\\omara\\desktop\\sistema-de-peliculas\\modelos\\peliculas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E7109953-BD70-4251-B60A-66EC508AE3D7}|vistas.csproj|c:\\users\\estudiante\\desktop\\sistema-de-peliculas\\crud\\user\\frmloginuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7109953-BD70-4251-B60A-66EC508AE3D7}|vistas.csproj|solutionrelative:user\\frmloginuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{009AC883-1E1E-4B64-A9CB-FFDBB61E45C0}|..\\Modelos\\Modelos.csproj|c:\\users\\omara\\desktop\\sistema-de-peliculas\\modelos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E7109953-BD70-4251-B60A-66EC508AE3D7}|vistas.csproj|c:\\users\\estudiante\\desktop\\sistema-de-peliculas\\crud\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7109953-BD70-4251-B60A-66EC508AE3D7}|vistas.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Estudiante\\Desktop\\CRUDySQL\\Modelos\\Peliculas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{009AC883-1E1E-4B64-A9CB-FFDBB61E45C0}|..\\Modelos\\Modelos.csproj|c:\\users\\estudiante\\desktop\\sistema-de-peliculas\\modelos\\conexiondb\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7109953-BD70-4251-B60A-66EC508AE3D7}|vistas.csproj|c:\\users\\estudiante\\desktop\\sistema-de-peliculas\\crud\\user\\frmregistraruser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E7109953-BD70-4251-B60A-66EC508AE3D7}|vistas.csproj|solutionrelative:user\\frmregistraruser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7109953-BD70-4251-B60A-66EC508AE3D7}|vistas.csproj|c:\\users\\estudiante\\desktop\\sistema-de-peliculas\\crud\\user\\frmloginuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E7109953-BD70-4251-B60A-66EC508AE3D7}|vistas.csproj|solutionrelative:user\\frmloginuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7109953-BD70-4251-B60A-66EC508AE3D7}|vistas.csproj|c:\\users\\estudiante\\desktop\\sistema-de-peliculas\\crud\\formularios\\frmprincipalregistro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7109953-BD70-4251-B60A-66EC508AE3D7}|vistas.csproj|solutionrelative:formularios\\frmprincipalregistro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7109953-BD70-4251-B60A-66EC508AE3D7}|vistas.csproj|c:\\users\\estudiante\\desktop\\sistema-de-peliculas\\crud\\formularios\\frmprincipalregistro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E7109953-BD70-4251-B60A-66EC508AE3D7}|vistas.csproj|solutionrelative:formularios\\frmprincipalregistro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -27,69 +44,121 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Peliculas.cs",
-              "DocumentMoniker": "C:\\Users\\omara\\Desktop\\sistema-de-peliculas\\Modelos\\Peliculas.cs",
-              "RelativeDocumentMoniker": "..\\Modelos\\Peliculas.cs",
-              "ToolTip": "C:\\Users\\omara\\Desktop\\sistema-de-peliculas\\Modelos\\Peliculas.cs",
-              "RelativeToolTip": "..\\Modelos\\Peliculas.cs",
-              "ViewState": "AgIAAFQAAAAAMzMzMzMvwGkAAAAWAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\sistema-de-peliculas\\Modelos\\Entidades\\Usuario.cs",
+              "RelativeDocumentMoniker": "..\\Modelos\\Entidades\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\sistema-de-peliculas\\Modelos\\Entidades\\Usuario.cs",
+              "RelativeToolTip": "..\\Modelos\\Entidades\\Usuario.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAawDkAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T00:54:30.263Z",
+              "WhenOpened": "2025-08-22T15:29:09.441Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Conexion.cs",
-              "DocumentMoniker": "C:\\Users\\omara\\Desktop\\sistema-de-peliculas\\Modelos\\Conexion.cs",
-              "RelativeDocumentMoniker": "..\\Modelos\\Conexion.cs",
-              "ToolTip": "C:\\Users\\omara\\Desktop\\sistema-de-peliculas\\Modelos\\Conexion.cs",
-              "RelativeToolTip": "..\\Modelos\\Conexion.cs",
-              "ViewState": "AgIAAAYAAABgZmZmZmYOwA0AAABFAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\sistema-de-peliculas\\crud\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\sistema-de-peliculas\\crud\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T00:45:37.257Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "frmPeliculas.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\omara\\Desktop\\sistema-de-peliculas\\crud\\frmPeliculas.cs",
-              "RelativeDocumentMoniker": "frmPeliculas.cs",
-              "ToolTip": "C:\\Users\\omara\\Desktop\\sistema-de-peliculas\\crud\\frmPeliculas.cs [Dise\u00F1o]",
-              "RelativeToolTip": "frmPeliculas.cs [Dise\u00F1o]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-10T20:18:46.73Z",
-              "EditorCaption": " [Dise\u00F1o]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "frmPeliculas.cs",
-              "DocumentMoniker": "C:\\Users\\omara\\Desktop\\sistema-de-peliculas\\crud\\frmPeliculas.cs",
-              "RelativeDocumentMoniker": "frmPeliculas.cs",
-              "ToolTip": "C:\\Users\\omara\\Desktop\\sistema-de-peliculas\\crud\\frmPeliculas.cs",
-              "RelativeToolTip": "frmPeliculas.cs",
-              "ViewState": "AgIAAEgAAAAAAAAAAAAAwFoAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-10T21:35:22.125Z",
+              "WhenOpened": "2025-08-22T15:28:35.878Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "Peliculas.cs",
-              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\CRUDySQL\\Modelos\\Peliculas.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\Estudiante\\Desktop\\CRUDySQL\\Modelos\\Peliculas.cs",
-              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\CRUDySQL\\Modelos\\Peliculas.cs",
-              "RelativeToolTip": "..\\..\\..\\..\\Estudiante\\Desktop\\CRUDySQL\\Modelos\\Peliculas.cs",
+              "Title": "Conexion.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\sistema-de-peliculas\\Modelos\\ConexionDB\\Conexion.cs",
+              "RelativeDocumentMoniker": "..\\Modelos\\ConexionDB\\Conexion.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\sistema-de-peliculas\\Modelos\\ConexionDB\\Conexion.cs",
+              "RelativeToolTip": "..\\Modelos\\ConexionDB\\Conexion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABDAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-10T21:10:22.632Z"
+              "WhenOpened": "2025-08-22T15:26:39.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmRegistrarUser.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\sistema-de-peliculas\\crud\\user\\frmRegistrarUser.cs",
+              "RelativeDocumentMoniker": "user\\frmRegistrarUser.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\sistema-de-peliculas\\crud\\user\\frmRegistrarUser.cs",
+              "RelativeToolTip": "user\\frmRegistrarUser.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAD4vx4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T15:20:30.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmLoginUser.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\sistema-de-peliculas\\crud\\user\\frmLoginUser.cs",
+              "RelativeDocumentMoniker": "user\\frmLoginUser.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\sistema-de-peliculas\\crud\\user\\frmLoginUser.cs",
+              "RelativeToolTip": "user\\frmLoginUser.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAWwDQAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T15:13:33.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmLoginUser.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\sistema-de-peliculas\\crud\\user\\frmLoginUser.cs",
+              "RelativeDocumentMoniker": "user\\frmLoginUser.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\sistema-de-peliculas\\crud\\user\\frmLoginUser.cs [Dise\u00F1o]",
+              "RelativeToolTip": "user\\frmLoginUser.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T14:57:46.772Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmRegistrarUser.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\sistema-de-peliculas\\crud\\user\\frmRegistrarUser.cs",
+              "RelativeDocumentMoniker": "user\\frmRegistrarUser.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\sistema-de-peliculas\\crud\\user\\frmRegistrarUser.cs [Dise\u00F1o]",
+              "RelativeToolTip": "user\\frmRegistrarUser.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T14:59:25.61Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmPrincipalRegistro.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\sistema-de-peliculas\\crud\\Formularios\\frmPrincipalRegistro.cs",
+              "RelativeDocumentMoniker": "Formularios\\frmPrincipalRegistro.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\sistema-de-peliculas\\crud\\Formularios\\frmPrincipalRegistro.cs",
+              "RelativeToolTip": "Formularios\\frmPrincipalRegistro.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAWwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T15:00:08.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmPrincipalRegistro.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\sistema-de-peliculas\\crud\\Formularios\\frmPrincipalRegistro.cs",
+              "RelativeDocumentMoniker": "Formularios\\frmPrincipalRegistro.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\sistema-de-peliculas\\crud\\Formularios\\frmPrincipalRegistro.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Formularios\\frmPrincipalRegistro.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T14:20:30.042Z",
+              "EditorCaption": " [Dise\u00F1o]"
             }
           ]
         }
